@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="crit_skins_mine">My skins</string>
+    <string name="crit_skins_catalog">Crit catalog</string>
+    <string name="crit_skins_search">Search skins</string>
+    <string name="crit_skins_add_png">Add PNG</string>
+    <string name="crit_skins_import">Import skin</string>
+    <string name="crit_skins_imported">Added %1$s to My skins</string>
+    <string name="crit_skins_saved">In My skins</string>
+    <string name="crit_skins_unnamed">Skin %1$d</string>
+    <string name="crit_skins_apply">Apply to %1$s</string>
+    <string name="crit_skins_wearing">Worn by %1$s</string>
+    <string name="crit_skins_active">In use</string>
+    <string name="crit_skins_choose_account">Select an account to apply skins.</string>
+    <string name="crit_skins_unsupported">This account manages skins on its own server.</string>
+    <string name="crit_skins_hd_offline">HD skins require a local account.</string>
+    <string name="crit_skins_confirm_upload">Upload %1$s as the Minecraft skin for %2$s? This changes your online profile.</string>
+    <string name="crit_skins_rotate">Drag to rotate</string>
+    <string name="crit_skins_default">Built-in</string>
+    <string name="crit_skins_no_matches">No matching skins</string>
+    <string name="crit_skins_empty">The catalog has no skins yet.</string>
+    <string name="crit_skins_stale">Showing the saved catalog. Some previews may be unavailable.</string>
+    <string name="crit_skins_catalog_error">Couldn’t load the Crit catalog. Check your connection or try again later.</string>
+    <string name="crit_skins_library_error">Couldn’t read your skin library.</string>
+    <string name="crit_skins_preview_error">Couldn’t load this skin.</string>
+    <string name="crit_skins_import_error">Couldn’t save this skin. Check the file and available storage.</string>
+    <string name="crit_skins_no_picker">No file picker is available to open a PNG.</string>
+</resources>

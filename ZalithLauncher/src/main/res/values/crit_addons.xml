@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="crit_addons_choose_source">Choose add-on source</string>
+    <string name="crit_addons_search">Search %1$s</string>
+    <string name="crit_addons_search_projects">Search projects</string>
+    <string name="crit_addons_choose_instance">Choose instance</string>
+    <string name="crit_addons_no_instance">No instances</string>
+    <string name="crit_addons_browsing">Browse only</string>
+    <string name="crit_addons_unavailable">%1$s doesn’t offer this project for download in third-party launchers.</string>
+    <string name="crit_addons_create_instance">To download this project, open %1$s and choose %2$s.</string>
+    <string name="crit_addons_modpacks">Modpacks</string>
+    <string name="crit_addons_resource_packs">Resource packs</string>
+    <string name="crit_addons_shaders">Shaders</string>
+    <string name="crit_addons_page">Page %1$d</string>
+    <string name="crit_addons_by">by %1$s</string>
+    <string name="crit_addons_searching">Searching %1$s…</string>
+    <string name="crit_addons_search_failed">Couldn’t load projects from %1$s</string>
+    <string name="crit_addons_empty">No matching projects</string>
+    <string name="crit_addons_empty_hint">Try another search, source, category or instance.</string>
+    <string name="crit_addons_end">No more projects</string>
+    <string name="crit_addons_destination">Instance: %1$s</string>
+    <string name="crit_addons_with_dependencies">Download with dependencies</string>
+    <string name="crit_addons_preparing">Preparing download…</string>
+    <string name="crit_addons_download_failed">Download failed. Please try again.</string>
+    <string name="crit_addons_already_installed">Already installed</string>
+    <plurals name="crit_addons_installed">
+        <item quantity="one">Installed %1$d file</item>
+        <item quantity="other">Installed %1$d files</item>
+    </plurals>
+</resources>

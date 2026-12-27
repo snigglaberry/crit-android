@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="crit_about_version">%1$s version: %2$s</string>
+    <string name="crit_about_chez_role">creator of crit launcher</string>
+    <string name="crit_about_movtery_role">author of zalithlauncher2 which crit is based on</string>
+    <string name="crit_about_car_tutorial">car tutorial</string>
+    <string name="crit_about_surprise">A smiling figure with a golden halo and outstretched wings</string>
+</resources>
